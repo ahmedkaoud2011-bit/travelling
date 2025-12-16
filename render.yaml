@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: travelling-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm run server
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      # Add your environment variables in Render dashboard:
+      # REACT_APP_AMADEUS_API_KEY
+      # REACT_APP_AMADEUS_CLIENT_SECRET
+      # REACT_APP_AMADEUS_API_BASE_URL
+      # SENDGRID_API_KEY
+      # SENDGRID_FROM_EMAIL
+      # ADMIN_EMAIL
+      # SENDGRID_FROM_NAME
+
